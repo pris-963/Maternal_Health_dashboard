@@ -1,0 +1,11 @@
+areaid,areaname,year,mmr,skilled_birth,mmr_previous,mmr_change,mmr_reduction_percent,sdg_target,sdg_gap,sdg_gap_percent,sdg_target_achieved,sdg_status,sdg_progress_score,mmr_rolling_3_year,mmr_improved,skilled_birth_gap,target_year
+IND,India,2011,,,,,,70,,,False,No Data,,,False,,2030
+IND,India,2013,,,,,,70,,,False,No Data,,,False,,2030
+IND,India,2014,130.0,,,,,70,60.0,85.71428571428571,False,At Risk,53.85,130.0,False,,2030
+IND,India,2015,11087.855,20.5375,130.0,10957.855,-8429.119230769229,70,11017.855,15739.792857142857,False,Off Track,0.63,5608.9275,False,79.4625,2030
+IND,India,2016,10308.0425,,11087.855,-779.8125,7.033032989699089,70,10238.0425,14625.774999999998,False,Off Track,0.68,7175.299166666667,True,,2030
+IND,India,2017,13381.24,,10308.0425,3073.1975,-29.813589728602697,70,13311.24,19016.057142857142,False,Off Track,0.52,11592.379166666666,False,,2030
+IND,India,2018,10738.97,0.93,13381.24,-2642.2700000000004,19.74607734410264,70,10668.97,15241.385714285712,False,Off Track,0.65,11476.084166666667,True,99.07,2030
+IND,India,2019,,1.0,10738.97,,,70,,,False,No Data,,12060.105000000001,False,99.0,2030
+IND,India,2020,,,,,,70,,,False,No Data,,10738.97,False,,2030
+IND,India,2021,,,,,,70,,,False,No Data,,,False,,2030
